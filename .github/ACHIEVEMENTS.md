@@ -10,9 +10,9 @@ followers 0, highest-starred repo 1 star, authored merged PRs 0.
 
 | Achievement | Earned by | Status / next step |
 | --- | --- | --- |
-| Quickdraw | Closing an issue or PR within 5 minutes of opening it | This tracker PR: issue + PR opened and closed/merged promptly |
-| YOLO | Merging a PR without a review | This tracker PR is merged without review |
-| Pull Shark | Merging pull requests | This tracker PR is the first merged PR; more real PRs raise the tier |
+| Quickdraw | Closing an issue or PR within 5 minutes of opening it | Done 2026-12-15: issue #1 opened 12:00:59Z, closed 12:01:04Z; PR #2 merged 3s after opening (GitHub usually shows the badge within ~24h) |
+| YOLO | Merging a PR without a review | Done 2026-12-15: PR #2 merged with no review requested |
+| Pull Shark | Merging pull requests | PR #2 (merge commit `37a2ab7`) is the first merged PR; more real PRs raise the tier |
 | Pair Extraordinaire | Co-authored commits on merged PRs | Needs a real second contributor on a merged PR — not faked with alt accounts |
 | Starstruck | A repository starred by many people (first tier at 16 stars) | Max repo stars = 1 today; needs real audience/sharing |
 | Galaxy Brain | An accepted answer in GitHub Discussions | Needs a helpful answer a maintainer accepts; ongoing |
