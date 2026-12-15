@@ -15,10 +15,20 @@ Building toward a career in security consulting: SOC detection engineering, DFIR
 
 > Stats above are live from the GitHub API (public contributions). They grow only with real work: commits, pull requests, issues, and reviews.
 
+## Core strengths — evidence, not claims
+
+| Area | What recruiters can verify here |
+| --- | --- |
+| **SOC / detection engineering** | Windows logon anomaly detector — brute force, credential compromise, lateral movement and service-account misuse, MITRE ATT&CK mapped, evidence-trail reports |
+| **DFIR** | Filesystem timeline from $MFT/USN/LNK exports with explainable ranking; privacy-first CDR forensic dashboard with hash-verified evidence export; Windows process monitoring |
+| **GRC** | ISO/IEC 27001:2022 Annex A coverage tracker — auditor evidence matrix, prioritised gap register, stale-evidence freshness checks |
+| **Engineering discipline** | Pure-Python standard-library tools, tested, linted, CI-gated; exit codes designed for automation; limitations stated in every README |
+
 ## Featured work
 
 - [soc-windows-logon-anomaly-detector](https://github.com/11AyushPateL/soc-windows-logon-anomaly-detector) — Windows Security log anomaly detection for SOC triage, MITRE ATT&CK mapped.
 - [dfir-mft-timeline-builder](https://github.com/11AyushPateL/dfir-mft-timeline-builder) — ranked, explainable DFIR filesystem timeline from $MFT/USN/LNK exports.
+- [grc-control-evidence-tracker](https://github.com/11AyushPateL/grc-control-evidence-tracker) — ISO 27001:2022 control coverage: evidence matrix plus prioritised gap register.
 - [CDR](https://github.com/11AyushPateL/CDR) — privacy-first call-detail-record forensic dashboard with hash-verified evidence export.
 - [Windows-Process-Monitoring](https://github.com/11AyushPateL/Windows-Process-Monitoring) — Windows process monitoring for sysadmin and DFIR triage.
 
