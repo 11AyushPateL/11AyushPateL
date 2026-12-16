@@ -9,8 +9,8 @@ Building toward a career in security consulting: SOC detection engineering, DFIR
 ## Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=11AyushPateL&amp;show_icons=true&amp;include_all_contributions=true&amp;hide_rank=true&amp;disable_animations=true&amp;border_radius=8&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=e6edf3&amp;text_color=8b949e&amp;icon_color=58a6ff" alt="GitHub stats" />
-  <img height="180" src="https://streak-stats.demolab.com/?user=11AyushPateL&amp;border_radius=8&amp;background=0d1117&amp;border=30363d&amp;stroke=21262d&amp;ring=58a6ff&amp;fire=79c0ff&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;currStreakLabel=79c0ff&amp;sideLabels=8b949e&amp;dates=768390" alt="GitHub streak" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=11AyushPateL&amp;show_icons=true&amp;include_all_contributions=true&amp;hide_rank=true&amp;disable_animations=true&amp;cache_seconds=1800&amp;border_radius=8&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=e6edf3&amp;text_color=8b949e&amp;icon_color=58a6ff" alt="GitHub stats" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=11AyushPateL&amp;dates=768390&amp;sideLabels=8b949e&amp;currStreakLabel=79c0ff&amp;sideNums=e6edf3&amp;currStreakNum=e6edf3&amp;fire=79c0ff&amp;ring=58a6ff&amp;stroke=21262d&amp;border=30363d&amp;background=0d1117&amp;border_radius=8" alt="GitHub streak" />
 </div>
 
 > Stats above are live from the GitHub API (public contributions). They grow only with real work: commits, pull requests, issues, and reviews.
