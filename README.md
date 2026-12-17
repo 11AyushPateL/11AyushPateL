@@ -29,6 +29,7 @@ Building toward a career in security consulting: SOC detection engineering, DFIR
 - [soc-windows-logon-anomaly-detector](https://github.com/11AyushPateL/soc-windows-logon-anomaly-detector) — Windows Security log anomaly detection for SOC triage, MITRE ATT&CK mapped.
 - [dfir-mft-timeline-builder](https://github.com/11AyushPateL/dfir-mft-timeline-builder) — ranked, explainable DFIR filesystem timeline from $MFT/USN/LNK exports.
 - [grc-control-evidence-tracker](https://github.com/11AyushPateL/grc-control-evidence-tracker) — ISO 27001:2022 control coverage: evidence matrix plus prioritised gap register.
+- [dev-asset-inventory-api](https://github.com/11AyushPateL/dev-asset-inventory-api) — tested FastAPI asset-inventory API: validated writes, parameterised SQL, scoped CORS, non-root container.
 - [CDR](https://github.com/11AyushPateL/CDR) — privacy-first call-detail-record forensic dashboard with hash-verified evidence export.
 - [Windows-Process-Monitoring](https://github.com/11AyushPateL/Windows-Process-Monitoring) — Windows process monitoring for sysadmin and DFIR triage.
 
